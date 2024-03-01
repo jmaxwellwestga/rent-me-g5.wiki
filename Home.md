@@ -4,5 +4,6 @@ This is the wiki for Group 5.
 
 ## Links
 
-* [RentMe Product Backlog G5](https://justinmaxwell76.atlassian.net/wiki/spaces/TEAM/pages/33137/RentMe+Product+Backlog+G5)
+* [RentMe Product Backlog G5](https://drive.google.com/file/d/1MPgqVcxDVUPipvFXGQuZESR-bByrUcGA/view?usp=drive_link)
+* 
 
